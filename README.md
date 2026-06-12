@@ -15,9 +15,3 @@ Ejecutar:
 ```bash
 python app.py
 ```
-
-Probar la API JSON:
-
-```bash
-curl -X POST -H "Content-Type: application/json" -d '{"ingresos":3500, "gastos":1200}' http://127.0.0.1:5000/api/predict
-```
